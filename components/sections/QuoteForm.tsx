@@ -138,8 +138,8 @@ export default function QuoteForm() {
                     r="30"
                     stroke="#F0EAE4"
                     strokeWidth="1.5"
-                    initial={{ pathLength: 0 }}
-                    animate={{ pathLength: 1 }}
+                    // initial={{ pathLength: 0 }}
+                    // animate={{ pathLength: 1 }}
                     transition={{ duration: 0.9, ease }}
                   />
                   <motion.path
@@ -148,8 +148,8 @@ export default function QuoteForm() {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    initial={{ pathLength: 0 }}
-                    animate={{ pathLength: 1 }}
+                    // initial={{ pathLength: 0 }}
+                    // animate={{ pathLength: 1 }}
                     transition={{ duration: 0.7, ease, delay: 0.7 }}
                   />
                 </svg>

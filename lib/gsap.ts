@@ -7,7 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
  * Register GSAP plugins exactly once (safe under React strict mode and HMR).
  * Always import `gsap` and `ScrollTrigger` from this file.
  */
-if (typeof window !== "undefined" && !gsap.core.globals().ScrollTrigger) {
+if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
 }
 
